@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="utf-8">
+  <title>Confirm Your Email - VYBN</title>
+  <style>
+    body { font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif; background-color: #f4f4f5; margin: 0; padding: 0; }
+    .container { max-width: 600px; margin: 40px auto; background-color: #ffffff; border: 1px solid #e4e4e7; border-radius: 8px; overflow: hidden; }
+    .header { background-color: #000000; color: #ffffff; padding: 30px; text-align: center; }
+    .logo { font-size: 24px; font-weight: 900; letter-spacing: 0.2em; text-transform: uppercase; text-decoration: none; color: #ffffff; }
+    .content { padding: 40px 30px; color: #18181b; }
+    .h1 { font-size: 20px; font-weight: 700; margin-bottom: 20px; text-transform: uppercase; letter-spacing: 0.05em; }
+    .p { font-size: 16px; line-height: 1.6; margin-bottom: 20px; color: #52525b; }
+    .button { display: inline-block; background-color: #000000; color: #ffffff; padding: 14px 28px; text-decoration: none; border-radius: 4px; font-weight: 600; font-size: 14px; text-transform: uppercase; letter-spacing: 0.1em; margin-top: 20px; }
+    .footer { background-color: #f4f4f5; padding: 20px; text-align: center; font-size: 12px; color: #a1a1aa; }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <div class="header">
+      <a href="{{ .SiteURL }}" class="logo">VYBN</a>
+    </div>
+    <div class="content">
+      <h1 class="h1">Confirm Your Account</h1>
+      <p class="p">Welcome to VYBN. Please confirm your email address to activate your account and start shopping.</p>
+      <p class="p"><a href="{{ .ConfirmationURL }}" class="button">Confirm Email</a></p>
+      <p class="p" style="font-size: 12px; margin-top: 30px;">If you didn't create an account, you can safely ignore this email.</p>
+    </div>
+    <div class="footer">
+      &copy; {{ .CurrentYear }} VYBN. All rights reserved.
+    </div>
+  </div>
+</body>
+</html>
